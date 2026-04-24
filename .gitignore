@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Build output
+build/
+out/
+release/
+dist/
+
+# Cache
+*.tsbuildinfo
+*.log
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Claude / AI
+.claude/
